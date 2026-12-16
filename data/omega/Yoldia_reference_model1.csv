@@ -1,0 +1,25 @@
+Species,Gene,Gender,dN_dS,google_sheet_row
+Yoldia hyperborea,atp6,female,0.00427726,2
+Yoldia hyperborea,atp6,male,0.0113903,40
+Yoldia hyperborea,cob,female,0.05167,70
+Yoldia hyperborea,cob,male,0.0348294,76
+Yoldia hyperborea,cox1,male,0.0186447,119
+Yoldia hyperborea,cox1,female,0.0136918,121
+Yoldia hyperborea,cox2,female,0.0266463,187
+Yoldia hyperborea,cox2,male,0.0123888,201
+Yoldia hyperborea,cox3,female,0.278298,215
+Yoldia hyperborea,cox3,male,0.0855137,217
+Yoldia hyperborea,nad1,male,0.183791,267
+Yoldia hyperborea,nad1,female,0.0479021,284
+Yoldia hyperborea,nad2,male,0.340915,322
+Yoldia hyperborea,nad2,female,0.0812463,335
+Yoldia hyperborea,nad3,male,,373
+Yoldia hyperborea,nad3,female,0.0762416,381
+Yoldia hyperborea,nad4,male,0.0288684,426
+Yoldia hyperborea,nad4,female,0.0147121,462
+Yoldia hyperborea,nad4l,female,,480
+Yoldia hyperborea,nad4l,male,0.0619602,494
+Yoldia hyperborea,nad5,female,0.02804,532
+Yoldia hyperborea,nad5,male,0.028631,555
+Yoldia hyperborea,nad6,female,0.191151,606
+Yoldia hyperborea,nad6,male,0.0583609,615

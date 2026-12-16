@@ -1,0 +1,81 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PQ164718.1 1 25329
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1421154
+PQ164718.1	Genbank	region	1	25329	.	+	.	ID=PQ164718.1:1..25329;Dbxref=taxon:1421154;Is_circular=true;Name=MT;gbkey=Src;genome=mitochondrion;mol_type=genomic DNA;sex=female
+PQ164718.1	Genbank	gene	38	1585	.	+	.	ID=gene-COX1;Name=COX1;gbkey=Gene;gene=COX1;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	38	1585	.	+	0	ID=cds-XDZ83920.1;Parent=gene-COX1;Dbxref=NCBI_GP:XDZ83920.1;Name=XDZ83920.1;gbkey=CDS;gene=COX1;product=cytochrome c oxidase subunit I;protein_id=XDZ83920.1;transl_table=5
+PQ164718.1	Genbank	gene	1665	2453	.	+	.	ID=gene-COX3;Name=COX3;gbkey=Gene;gene=COX3;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	1665	2453	.	+	0	ID=cds-XDZ83921.1;Parent=gene-COX3;Dbxref=NCBI_GP:XDZ83921.1;Name=XDZ83921.1;gbkey=CDS;gene=COX3;product=cytochrome c oxidase subunit III;protein_id=XDZ83921.1;transl_table=5
+PQ164718.1	Genbank	gene	2581	2874	.	+	.	ID=gene-ND4L;Name=ND4L;gbkey=Gene;gene=ND4L;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	2581	2874	.	+	0	ID=cds-XDZ83922.1;Parent=gene-ND4L;Dbxref=NCBI_GP:XDZ83922.1;Name=XDZ83922.1;gbkey=CDS;gene=ND4L;product=NADH dehydrogenase subunit 4L;protein_id=XDZ83922.1;transl_table=5
+PQ164718.1	Genbank	gene	2945	4252	.	+	.	ID=gene-ND4;Name=ND4;gbkey=Gene;gene=ND4;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	2945	4252	.	+	0	ID=cds-XDZ83923.1;Parent=gene-ND4;Dbxref=NCBI_GP:XDZ83923.1;Name=XDZ83923.1;gbkey=CDS;gene=ND4;product=NADH dehydrogenase subunit 4;protein_id=XDZ83923.1;transl_table=5
+PQ164718.1	Genbank	gene	4339	4692	.	+	.	ID=gene-ND3;Name=ND3;gbkey=Gene;gene=ND3;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	4339	4692	.	+	0	ID=cds-XDZ83924.1;Parent=gene-ND3;Dbxref=NCBI_GP:XDZ83924.1;Name=XDZ83924.1;gbkey=CDS;gene=ND3;product=NADH dehydrogenase subunit 3;protein_id=XDZ83924.1;transl_table=5
+PQ164718.1	Genbank	tRNA	4848	4913	.	+	.	ID=rna-PQ164718.1:4848..4913;gbkey=tRNA;product=tRNA-Ser
+PQ164718.1	Genbank	exon	4848	4913	.	+	.	ID=exon-PQ164718.1:4848..4913-1;Parent=rna-PQ164718.1:4848..4913;gbkey=tRNA;product=tRNA-Ser
+PQ164718.1	Genbank	gene	4926	6605	.	+	.	ID=gene-ND5;Name=ND5;gbkey=Gene;gene=ND5;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	4926	6605	.	+	0	ID=cds-XDZ83925.1;Parent=gene-ND5;Dbxref=NCBI_GP:XDZ83925.1;Name=XDZ83925.1;gbkey=CDS;gene=ND5;product=NADH dehydrogenase subunit 5;protein_id=XDZ83925.1;transl_table=5
+PQ164718.1	Genbank	gene	7062	8195	.	+	.	ID=gene-CYTB;Name=CYTB;gbkey=Gene;gene=CYTB;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	7062	8195	.	+	0	ID=cds-XDZ83926.1;Parent=gene-CYTB;Dbxref=NCBI_GP:XDZ83926.1;Name=XDZ83926.1;gbkey=CDS;gene=CYTB;product=cytochrome b;protein_id=XDZ83926.1;transl_table=5
+PQ164718.1	Genbank	tRNA	8305	8359	.	+	.	ID=rna-PQ164718.1:8305..8359;gbkey=tRNA;product=tRNA-Cys
+PQ164718.1	Genbank	exon	8305	8359	.	+	.	ID=exon-PQ164718.1:8305..8359-1;Parent=rna-PQ164718.1:8305..8359;gbkey=tRNA;product=tRNA-Cys
+PQ164718.1	Genbank	tRNA	9607	9679	.	+	.	ID=rna-PQ164718.1:9607..9679;gbkey=tRNA;product=tRNA-Met
+PQ164718.1	Genbank	exon	9607	9679	.	+	.	ID=exon-PQ164718.1:9607..9679-1;Parent=rna-PQ164718.1:9607..9679;gbkey=tRNA;product=tRNA-Met
+PQ164718.1	Genbank	rRNA	9720	10634	.	+	.	ID=rna-PQ164718.1:9720..10634;gbkey=rRNA;product=12S ribosomal RNA
+PQ164718.1	Genbank	exon	9720	10634	.	+	.	ID=exon-PQ164718.1:9720..10634-1;Parent=rna-PQ164718.1:9720..10634;gbkey=rRNA;product=12S ribosomal RNA
+PQ164718.1	Genbank	rRNA	10759	12211	.	+	.	ID=rna-PQ164718.1:10759..12211;gbkey=rRNA;product=16S ribosomal RNA
+PQ164718.1	Genbank	exon	10759	12211	.	+	.	ID=exon-PQ164718.1:10759..12211-1;Parent=rna-PQ164718.1:10759..12211;gbkey=rRNA;product=16S ribosomal RNA
+PQ164718.1	Genbank	tRNA	12348	12416	.	+	.	ID=rna-PQ164718.1:12348..12416;gbkey=tRNA;product=tRNA-Lys
+PQ164718.1	Genbank	exon	12348	12416	.	+	.	ID=exon-PQ164718.1:12348..12416-1;Parent=rna-PQ164718.1:12348..12416;gbkey=tRNA;product=tRNA-Lys
+PQ164718.1	Genbank	tRNA	14939	15008	.	+	.	ID=rna-PQ164718.1:14939..15008;gbkey=tRNA;product=tRNA-His
+PQ164718.1	Genbank	exon	14939	15008	.	+	.	ID=exon-PQ164718.1:14939..15008-1;Parent=rna-PQ164718.1:14939..15008;gbkey=tRNA;product=tRNA-His
+PQ164718.1	Genbank	gene	15916	17064	.	+	.	ID=gene-CYTB1;Name=CYTB1;gbkey=Gene;gene=CYTB1;gene_biotype=protein_coding
+PQ164718.1	Genbank	tRNA	17244	17309	.	+	.	ID=rna-PQ164718.1:17244..17309;gbkey=tRNA;product=tRNA-Glu
+PQ164718.1	Genbank	exon	17244	17309	.	+	.	ID=exon-PQ164718.1:17244..17309-1;Parent=rna-PQ164718.1:17244..17309;gbkey=tRNA;product=tRNA-Glu
+PQ164718.1	Genbank	tRNA	17315	17384	.	+	.	ID=rna-PQ164718.1:17315..17384;gbkey=tRNA;product=tRNA-Trp
+PQ164718.1	Genbank	exon	17315	17384	.	+	.	ID=exon-PQ164718.1:17315..17384-1;Parent=rna-PQ164718.1:17315..17384;gbkey=tRNA;product=tRNA-Trp
+PQ164718.1	Genbank	gene	17416	18111	.	+	.	ID=gene-COX2;Name=COX2;gbkey=Gene;gene=COX2;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	17416	18111	.	+	0	ID=cds-XDZ83927.1;Parent=gene-COX2;Dbxref=NCBI_GP:XDZ83927.1;Name=XDZ83927.1;gbkey=CDS;gene=COX2;product=cytochrome c oxidase subunit II;protein_id=XDZ83927.1;transl_table=5
+PQ164718.1	Genbank	tRNA	18163	18221	.	+	.	ID=rna-PQ164718.1:18163..18221;gbkey=tRNA;product=tRNA-Arg
+PQ164718.1	Genbank	exon	18163	18221	.	+	.	ID=exon-PQ164718.1:18163..18221-1;Parent=rna-PQ164718.1:18163..18221;gbkey=tRNA;product=tRNA-Arg
+PQ164718.1	Genbank	tRNA	18747	18821	.	+	.	ID=rna-PQ164718.1:18747..18821;gbkey=tRNA;product=tRNA-Ile
+PQ164718.1	Genbank	exon	18747	18821	.	+	.	ID=exon-PQ164718.1:18747..18821-1;Parent=rna-PQ164718.1:18747..18821;gbkey=tRNA;product=tRNA-Ile
+PQ164718.1	Genbank	tRNA	19039	19106	.	+	.	ID=rna-PQ164718.1:19039..19106;gbkey=tRNA;product=tRNA-Phe
+PQ164718.1	Genbank	exon	19039	19106	.	+	.	ID=exon-PQ164718.1:19039..19106-1;Parent=rna-PQ164718.1:19039..19106;gbkey=tRNA;product=tRNA-Phe
+PQ164718.1	Genbank	tRNA	19187	19256	.	+	.	ID=rna-PQ164718.1:19187..19256;gbkey=tRNA;product=tRNA-Asn
+PQ164718.1	Genbank	exon	19187	19256	.	+	.	ID=exon-PQ164718.1:19187..19256-1;Parent=rna-PQ164718.1:19187..19256;gbkey=tRNA;product=tRNA-Asn
+PQ164718.1	Genbank	tRNA	19469	19539	.	+	.	ID=rna-PQ164718.1:19469..19539;gbkey=tRNA;product=tRNA-Ala
+PQ164718.1	Genbank	exon	19469	19539	.	+	.	ID=exon-PQ164718.1:19469..19539-1;Parent=rna-PQ164718.1:19469..19539;gbkey=tRNA;product=tRNA-Ala
+PQ164718.1	Genbank	gene	19612	20517	.	+	.	ID=gene-ND1;Name=ND1;gbkey=Gene;gene=ND1;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	19612	20517	.	+	0	ID=cds-XDZ83928.1;Parent=gene-ND1;Dbxref=NCBI_GP:XDZ83928.1;Name=XDZ83928.1;gbkey=CDS;gene=ND1;product=NADH dehydrogenase subunit 1;protein_id=XDZ83928.1;transl_table=5
+PQ164718.1	Genbank	tRNA	20935	20999	.	+	.	ID=rna-PQ164718.1:20935..20999;gbkey=tRNA;product=tRNA-Gly
+PQ164718.1	Genbank	exon	20935	20999	.	+	.	ID=exon-PQ164718.1:20935..20999-1;Parent=rna-PQ164718.1:20935..20999;gbkey=tRNA;product=tRNA-Gly
+PQ164718.1	Genbank	tRNA	21203	21271	.	+	.	ID=rna-PQ164718.1:21203..21271;gbkey=tRNA;product=tRNA-Gln
+PQ164718.1	Genbank	exon	21203	21271	.	+	.	ID=exon-PQ164718.1:21203..21271-1;Parent=rna-PQ164718.1:21203..21271;gbkey=tRNA;product=tRNA-Gln
+PQ164718.1	Genbank	gene	21339	21506	.	+	.	ID=gene-ATP8;Name=ATP8;gbkey=Gene;gene=ATP8;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	21339	21506	.	+	0	ID=cds-XDZ83929.1;Parent=gene-ATP8;Dbxref=NCBI_GP:XDZ83929.1;Name=XDZ83929.1;gbkey=CDS;gene=ATP8;product=ATP synthase F0 subunit 8;protein_id=XDZ83929.1;transl_table=5
+PQ164718.1	Genbank	tRNA	21583	21648	.	+	.	ID=rna-PQ164718.1:21583..21648;gbkey=tRNA;product=tRNA-Leu
+PQ164718.1	Genbank	exon	21583	21648	.	+	.	ID=exon-PQ164718.1:21583..21648-1;Parent=rna-PQ164718.1:21583..21648;gbkey=tRNA;product=tRNA-Leu
+PQ164718.1	Genbank	tRNA	21829	21893	.	+	.	ID=rna-PQ164718.1:21829..21893;gbkey=tRNA;product=tRNA-Tyr
+PQ164718.1	Genbank	exon	21829	21893	.	+	.	ID=exon-PQ164718.1:21829..21893-1;Parent=rna-PQ164718.1:21829..21893;gbkey=tRNA;product=tRNA-Tyr
+PQ164718.1	Genbank	tRNA	21942	22010	.	+	.	ID=rna-PQ164718.1:21942..22010;gbkey=tRNA;product=tRNA-Val
+PQ164718.1	Genbank	exon	21942	22010	.	+	.	ID=exon-PQ164718.1:21942..22010-1;Parent=rna-PQ164718.1:21942..22010;gbkey=tRNA;product=tRNA-Val
+PQ164718.1	Genbank	tRNA	22210	22274	.	+	.	ID=rna-PQ164718.1:22210..22274;gbkey=tRNA;product=tRNA-Ser
+PQ164718.1	Genbank	exon	22210	22274	.	+	.	ID=exon-PQ164718.1:22210..22274-1;Parent=rna-PQ164718.1:22210..22274;gbkey=tRNA;product=tRNA-Ser
+PQ164718.1	Genbank	tRNA	22299	22366	.	+	.	ID=rna-PQ164718.1:22299..22366;gbkey=tRNA;product=tRNA-Asp
+PQ164718.1	Genbank	exon	22299	22366	.	+	.	ID=exon-PQ164718.1:22299..22366-1;Parent=rna-PQ164718.1:22299..22366;gbkey=tRNA;product=tRNA-Asp
+PQ164718.1	Genbank	gene	22426	22929	.	+	.	ID=gene-ND6;Name=ND6;gbkey=Gene;gene=ND6;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	22426	22929	.	+	0	ID=cds-XDZ83930.1;Parent=gene-ND6;Dbxref=NCBI_GP:XDZ83930.1;Name=XDZ83930.1;gbkey=CDS;gene=ND6;product=NADH dehydrogenase subunit 6;protein_id=XDZ83930.1;transl_table=5
+PQ164718.1	Genbank	tRNA	23027	23094	.	+	.	ID=rna-PQ164718.1:23027..23094;gbkey=tRNA;product=tRNA-Pro
+PQ164718.1	Genbank	exon	23027	23094	.	+	.	ID=exon-PQ164718.1:23027..23094-1;Parent=rna-PQ164718.1:23027..23094;gbkey=tRNA;product=tRNA-Pro
+PQ164718.1	Genbank	tRNA	23184	23249	.	+	.	ID=rna-PQ164718.1:23184..23249;gbkey=tRNA;product=tRNA-Met
+PQ164718.1	Genbank	exon	23184	23249	.	+	.	ID=exon-PQ164718.1:23184..23249-1;Parent=rna-PQ164718.1:23184..23249;gbkey=tRNA;product=tRNA-Met
+PQ164718.1	Genbank	tRNA	23267	23335	.	+	.	ID=rna-PQ164718.1:23267..23335;gbkey=tRNA;product=tRNA-Thr
+PQ164718.1	Genbank	exon	23267	23335	.	+	.	ID=exon-PQ164718.1:23267..23335-1;Parent=rna-PQ164718.1:23267..23335;gbkey=tRNA;product=tRNA-Thr
+PQ164718.1	Genbank	gene	23376	24047	.	+	.	ID=gene-ATP6;Name=ATP6;gbkey=Gene;gene=ATP6;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	23376	24047	.	+	0	ID=cds-XDZ83931.1;Parent=gene-ATP6;Dbxref=NCBI_GP:XDZ83931.1;Name=XDZ83931.1;gbkey=CDS;gene=ATP6;product=ATP synthase F0 subunit 6;protein_id=XDZ83931.1;transl_table=5
+PQ164718.1	Genbank	gene	24322	25329	.	+	.	ID=gene-ND2;Name=ND2;gbkey=Gene;gene=ND2;gene_biotype=protein_coding
+PQ164718.1	Genbank	CDS	24322	25329	.	+	0	ID=cds-XDZ83932.1;Parent=gene-ND2;Dbxref=NCBI_GP:XDZ83932.1;Name=XDZ83932.1;gbkey=CDS;gene=ND2;product=NADH dehydrogenase subunit 2;protein_id=XDZ83932.1;transl_table=5

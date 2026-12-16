@@ -1,0 +1,14 @@
+Gene,Codons,Taxa,Run state,omega F,omega M,dN F,dS F,dN M,dS M,lnL,F source QC,M source QC,QC F,QC M,Convergence warning,Method,Notes
+atp6,108,53,COMPLETED,0.00274312,0.00802188,0.0,0.0,0.0197,2.4571,-14720.370008,PASS,PARTIAL_CDS,DS_NEAR_ZERO,PARTIAL_CDS,NO,"model=2, method=1, original",M partial CDS
+cob0,304,53,COMPLETED,0.049811,,0.0254,0.5109,,,-33502.728997,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+cob1,293,53,COMPLETED,0.165288,,0.19,1.1494,,,-32696.129605,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+cox1,459,53,COMPLETED,0.173022,,0.0097,0.0561,,,-43448.862979,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+cox2,199,53,COMPLETED,23.8305,0.0137503,0.0094,0.0004,0.0123,0.8941,-24512.936288,PASS,PASS,DS_NEAR_ZERO,OK,NO,"model=2, method=1, original",
+cox3,218,53,COMPLETED,0.169963,,0.0629,0.3703,,,-26803.160134,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+nad1,265,53,COMPLETED,0.0453957,,0.0288,0.6352,,,-31116.115682,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+nad2,254,53,COMPLETED,0.0777618,,0.0249,0.3206,,,-36205.819567,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+nad3,96,53,COMPLETED,0.0476564,,0.0357,0.7498,,,-12120.356893,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,YES,"model=2, method=1, alternative/start_k4_w08_method1","2 starts; delta lnL=1e-06; best=alternative/start_k4_w08_method1; M is GenBank reference, not XZ7647; sample omega M = NA; PAML CHECK CONVERGENCE"
+nad4,367,53,COMPLETED,0.0612735,,0.0249,0.4057,,,-48892.659677,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+nad4l,64,53,COMPLETED,0.0616196,,0.0404,0.6551,,,-8539.219406,PARTIAL_CDS,INSUFFICIENT_DATA,PARTIAL_CDS,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA; F partial CDS"
+nad5,398,53,COMPLETED,0.040394,,0.026,0.6431,,,-53524.599685,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"
+nad6,93,53,COMPLETED,0.0420762,,0.041,0.9742,,,-13581.802569,PASS,INSUFFICIENT_DATA,OK,NO SAMPLE M; REFERENCE ONLY,NO,"model=2, method=1, original","M is GenBank reference, not XZ7647; sample omega M = NA"

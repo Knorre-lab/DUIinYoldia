@@ -1,0 +1,14 @@
+/build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.Rhistory
+.RData
+*.bam
+*.bai
+*.fastq*
+*.fq*
+*.log
+.ipynb_checkpoints/

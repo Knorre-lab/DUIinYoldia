@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+# Preserve archived reports byte for byte for checksum validation.
+data/omega/XZ*.csv -text

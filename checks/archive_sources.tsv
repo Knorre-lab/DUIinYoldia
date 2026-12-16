@@ -1,0 +1,17 @@
+Data file	Original path in mollusca_tech_new
+maps/male.fa	feature rich annotations/Yoldia_male.fasta
+maps/male.gff	feature rich annotations/yoldia_male_featurerich.gff3
+maps/male.depth.tsv	transcriptomic_coverage_male.txt
+maps/female.fa	feature rich annotations/Yoldia_female.fasta
+maps/female.gff	feature rich annotations/yoldia_female_featurerich.gff3
+maps/female.depth.tsv	transcriptomic_coverage_female.txt
+maps/nuculana.gff	Nuculana_feature_rich.gff
+maps/nuculana.fa	Nucculana_cleared.fa
+maps/blocks.tsv	bivalve_techn/Genome_alignment/yoldia_alignment.backbone
+maps/shuffled.txt	sim_scores.csv
+maps/generated.txt	sim_scores_generated.csv
+alignments/cytb.fa	COB_trees_fin/cob_align_export.fa
+trees/syn.nwk	COB_trees_fin/cob_syn_tree.nwk.txt
+trees/nonsyn.nwk	COB_trees_fin/cob_nsyn_tree.nwk.txt
+trees/cox1.nwk	paml_alignments/cob_paml/cox1_upd_manual_save.nwk.txt
+alignments/nd2_orfan.fa	nad2_ORF_aln_tree/nad2_orf_cobalt.fa

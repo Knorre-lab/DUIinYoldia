@@ -1,0 +1,82 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region PP541907.1 1 20771
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1421154
+PP541907.1	Genbank	region	1	20771	.	+	.	ID=PP541907.1:1..20771;Dbxref=taxon:1421154;Is_circular=true;Name=MT;gbkey=Src;genome=mitochondrion;mol_type=genomic DNA;sex=male;tissue-type=gonads
+PP541907.1	Genbank	gene	40	1638	.	+	.	ID=gene-COX1;Name=COX1;gbkey=Gene;gene=COX1;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	40	1638	.	+	0	ID=cds-XAT91329.1;Parent=gene-COX1;Dbxref=NCBI_GP:XAT91329.1;Name=XAT91329.1;gbkey=CDS;gene=COX1;product=cytochrome c oxidase subunit I;protein_id=XAT91329.1;transl_table=5
+PP541907.1	Genbank	gene	1662	2450	.	+	.	ID=gene-COX3;Name=COX3;gbkey=Gene;gene=COX3;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	1662	2450	.	+	0	ID=cds-XAT91330.1;Parent=gene-COX3;Dbxref=NCBI_GP:XAT91330.1;Name=XAT91330.1;gbkey=CDS;gene=COX3;product=cytochrome c oxidase subunit III;protein_id=XAT91330.1;transl_table=5
+PP541907.1	Genbank	gene	2567	2860	.	+	.	ID=gene-ND4L;Name=ND4L;gbkey=Gene;gene=ND4L;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	2567	2860	.	+	0	ID=cds-XAT91331.1;Parent=gene-ND4L;Dbxref=NCBI_GP:XAT91331.1;Name=XAT91331.1;gbkey=CDS;gene=ND4L;product=NADH-ubiquinone oxidoreductase subunit 4L;protein_id=XAT91331.1;transl_table=5
+PP541907.1	Genbank	gene	2884	4233	.	+	.	ID=gene-ND4;Name=ND4;gbkey=Gene;gene=ND4;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	2884	4233	.	+	0	ID=cds-XAT91332.1;Parent=gene-ND4;Dbxref=NCBI_GP:XAT91332.1;Name=XAT91332.1;gbkey=CDS;gene=ND4;product=NADH-ubiquinone oxidoreductase subunit 4;protein_id=XAT91332.1;transl_table=5
+PP541907.1	Genbank	gene	4320	4673	.	+	.	ID=gene-ND3;Name=ND3;gbkey=Gene;gene=ND3;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	4320	4673	.	+	0	ID=cds-XAT91333.1;Parent=gene-ND3;Dbxref=NCBI_GP:XAT91333.1;Name=XAT91333.1;gbkey=CDS;gene=ND3;product=NADH-ubiquinone oxidoreductase subunit 3;protein_id=XAT91333.1;transl_table=5
+PP541907.1	Genbank	tRNA	4771	4837	.	+	.	ID=rna-PP541907.1:4771..4837;gbkey=tRNA;product=tRNA-Ser
+PP541907.1	Genbank	exon	4771	4837	.	+	.	ID=exon-PP541907.1:4771..4837-1;Parent=rna-PP541907.1:4771..4837;gbkey=tRNA;product=tRNA-Ser
+PP541907.1	Genbank	gene	4850	6529	.	+	.	ID=gene-ND5;Name=ND5;gbkey=Gene;gene=ND5;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	4850	6529	.	+	0	ID=cds-XAT91334.1;Parent=gene-ND5;Dbxref=NCBI_GP:XAT91334.1;Name=XAT91334.1;gbkey=CDS;gene=ND5;product=NADH-ubiquinone oxidoreductase subunit 5;protein_id=XAT91334.1;transl_table=5
+PP541907.1	Genbank	tRNA	6536	6605	.	+	.	ID=rna-PP541907.1:6536..6605;gbkey=tRNA;product=tRNA-His
+PP541907.1	Genbank	exon	6536	6605	.	+	.	ID=exon-PP541907.1:6536..6605-1;Parent=rna-PP541907.1:6536..6605;gbkey=tRNA;product=tRNA-His
+PP541907.1	Genbank	gene	6754	7887	.	+	.	ID=gene-CYTB;Name=CYTB;gbkey=Gene;gene=CYTB;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	6754	7887	.	+	0	ID=cds-XAT91335.1;Parent=gene-CYTB;Dbxref=NCBI_GP:XAT91335.1;Name=XAT91335.1;gbkey=CDS;gene=CYTB;product=cytochrome b;protein_id=XAT91335.1;transl_table=5
+PP541907.1	Genbank	tRNA	7968	8033	.	+	.	ID=rna-PP541907.1:7968..8033;gbkey=tRNA;product=tRNA-Cys
+PP541907.1	Genbank	exon	7968	8033	.	+	.	ID=exon-PP541907.1:7968..8033-1;Parent=rna-PP541907.1:7968..8033;gbkey=tRNA;product=tRNA-Cys
+PP541907.1	Genbank	tRNA	8073	8139	.	+	.	ID=rna-PP541907.1:8073..8139;gbkey=tRNA;product=tRNA-Glu
+PP541907.1	Genbank	exon	8073	8139	.	+	.	ID=exon-PP541907.1:8073..8139-1;Parent=rna-PP541907.1:8073..8139;gbkey=tRNA;product=tRNA-Glu
+PP541907.1	Genbank	tRNA	8144	8213	.	+	.	ID=rna-PP541907.1:8144..8213;gbkey=tRNA;product=tRNA-Trp
+PP541907.1	Genbank	exon	8144	8213	.	+	.	ID=exon-PP541907.1:8144..8213-1;Parent=rna-PP541907.1:8144..8213;gbkey=tRNA;product=tRNA-Trp
+PP541907.1	Genbank	gene	8245	8940	.	+	.	ID=gene-COX2;Name=COX2;gbkey=Gene;gene=COX2;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	8245	8940	.	+	0	ID=cds-XAT91336.1;Parent=gene-COX2;Dbxref=NCBI_GP:XAT91336.1;Name=XAT91336.1;gbkey=CDS;gene=COX2;product=cytochrome c oxidase subunit II;protein_id=XAT91336.1;transl_table=5
+PP541907.1	Genbank	tRNA	8999	9058	.	+	.	ID=rna-PP541907.1:8999..9058;gbkey=tRNA;product=tRNA-Arg
+PP541907.1	Genbank	exon	8999	9058	.	+	.	ID=exon-PP541907.1:8999..9058-1;Parent=rna-PP541907.1:8999..9058;gbkey=tRNA;product=tRNA-Arg
+PP541907.1	Genbank	tRNA	9292	9365	.	+	.	ID=rna-PP541907.1:9292..9365;gbkey=tRNA;product=tRNA-Ile
+PP541907.1	Genbank	exon	9292	9365	.	+	.	ID=exon-PP541907.1:9292..9365-1;Parent=rna-PP541907.1:9292..9365;gbkey=tRNA;product=tRNA-Ile
+PP541907.1	Genbank	rRNA	9366	10487	.	+	.	ID=rna-PP541907.1:9366..10487;gbkey=rRNA;product=small subunit ribosomal RNA
+PP541907.1	Genbank	exon	9366	10487	.	+	.	ID=exon-PP541907.1:9366..10487-1;Parent=rna-PP541907.1:9366..10487;gbkey=rRNA;product=small subunit ribosomal RNA
+PP541907.1	Genbank	rRNA	10488	11964	.	+	.	ID=rna-PP541907.1:10488..11964;gbkey=rRNA;product=large subunit ribosomal RNA
+PP541907.1	Genbank	exon	10488	11964	.	+	.	ID=exon-PP541907.1:10488..11964-1;Parent=rna-PP541907.1:10488..11964;gbkey=rRNA;product=large subunit ribosomal RNA
+PP541907.1	Genbank	tRNA	12089	12153	.	+	.	ID=rna-PP541907.1:12089..12153;gbkey=tRNA;product=tRNA-Lys
+PP541907.1	Genbank	exon	12089	12153	.	+	.	ID=exon-PP541907.1:12089..12153-1;Parent=rna-PP541907.1:12089..12153;gbkey=tRNA;product=tRNA-Lys
+PP541907.1	Genbank	tRNA	13270	13345	.	+	.	ID=rna-PP541907.1:13270..13345;gbkey=tRNA;product=tRNA-Leu
+PP541907.1	Genbank	exon	13270	13345	.	+	.	ID=exon-PP541907.1:13270..13345-1;Parent=rna-PP541907.1:13270..13345;gbkey=tRNA;product=tRNA-Leu
+PP541907.1	Genbank	tRNA	13403	13471	.	+	.	ID=rna-PP541907.1:13403..13471;gbkey=tRNA;product=tRNA-Phe
+PP541907.1	Genbank	exon	13403	13471	.	+	.	ID=exon-PP541907.1:13403..13471-1;Parent=rna-PP541907.1:13403..13471;gbkey=tRNA;product=tRNA-Phe
+PP541907.1	Genbank	tRNA	13713	13783	.	+	.	ID=rna-PP541907.1:13713..13783;gbkey=tRNA;product=tRNA-Asn
+PP541907.1	Genbank	exon	13713	13783	.	+	.	ID=exon-PP541907.1:13713..13783-1;Parent=rna-PP541907.1:13713..13783;gbkey=tRNA;product=tRNA-Asn
+PP541907.1	Genbank	tRNA	13837	13901	.	+	.	ID=rna-PP541907.1:13837..13901;gbkey=tRNA;product=tRNA-Ala
+PP541907.1	Genbank	exon	13837	13901	.	+	.	ID=exon-PP541907.1:13837..13901-1;Parent=rna-PP541907.1:13837..13901;gbkey=tRNA;product=tRNA-Ala
+PP541907.1	Genbank	gene	14630	15535	.	+	.	ID=gene-ND1;Name=ND1;gbkey=Gene;gene=ND1;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	14630	15535	.	+	0	ID=cds-XAT91337.1;Parent=gene-ND1;Dbxref=NCBI_GP:XAT91337.1;Name=XAT91337.1;gbkey=CDS;gene=ND1;product=NADH-ubiquinone oxidoreductase subunit 1;protein_id=XAT91337.1;transl_table=5
+PP541907.1	Genbank	tRNA	15857	15922	.	+	.	ID=rna-PP541907.1:15857..15922;gbkey=tRNA;product=tRNA-Gly
+PP541907.1	Genbank	exon	15857	15922	.	+	.	ID=exon-PP541907.1:15857..15922-1;Parent=rna-PP541907.1:15857..15922;gbkey=tRNA;product=tRNA-Gly
+PP541907.1	Genbank	tRNA	16069	16138	.	+	.	ID=rna-PP541907.1:16069..16138;gbkey=tRNA;product=tRNA-Gln
+PP541907.1	Genbank	exon	16069	16138	.	+	.	ID=exon-PP541907.1:16069..16138-1;Parent=rna-PP541907.1:16069..16138;gbkey=tRNA;product=tRNA-Gln
+PP541907.1	Genbank	gene	16236	16403	.	+	.	ID=gene-ATP8;Name=ATP8;gbkey=Gene;gene=ATP8;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	16236	16403	.	+	0	ID=cds-XAT91338.1;Parent=gene-ATP8;Dbxref=NCBI_GP:XAT91338.1;Name=XAT91338.1;gbkey=CDS;gene=ATP8;product=ATP synthase F0 subunit 8;protein_id=XAT91338.1;transl_table=5
+PP541907.1	Genbank	tRNA	16483	16549	.	+	.	ID=rna-PP541907.1:16483..16549;gbkey=tRNA;product=tRNA-Leu
+PP541907.1	Genbank	exon	16483	16549	.	+	.	ID=exon-PP541907.1:16483..16549-1;Parent=rna-PP541907.1:16483..16549;gbkey=tRNA;product=tRNA-Leu
+PP541907.1	Genbank	tRNA	16697	16762	.	+	.	ID=rna-PP541907.1:16697..16762;gbkey=tRNA;product=tRNA-Tyr
+PP541907.1	Genbank	exon	16697	16762	.	+	.	ID=exon-PP541907.1:16697..16762-1;Parent=rna-PP541907.1:16697..16762;gbkey=tRNA;product=tRNA-Tyr
+PP541907.1	Genbank	tRNA	16804	16873	.	+	.	ID=rna-PP541907.1:16804..16873;gbkey=tRNA;product=tRNA-Val
+PP541907.1	Genbank	exon	16804	16873	.	+	.	ID=exon-PP541907.1:16804..16873-1;Parent=rna-PP541907.1:16804..16873;gbkey=tRNA;product=tRNA-Val
+PP541907.1	Genbank	tRNA	16999	17064	.	+	.	ID=rna-PP541907.1:16999..17064;gbkey=tRNA;product=tRNA-Ser
+PP541907.1	Genbank	exon	16999	17064	.	+	.	ID=exon-PP541907.1:16999..17064-1;Parent=rna-PP541907.1:16999..17064;gbkey=tRNA;product=tRNA-Ser
+PP541907.1	Genbank	tRNA	17094	17163	.	+	.	ID=rna-PP541907.1:17094..17163;gbkey=tRNA;product=tRNA-Asp
+PP541907.1	Genbank	exon	17094	17163	.	+	.	ID=exon-PP541907.1:17094..17163-1;Parent=rna-PP541907.1:17094..17163;gbkey=tRNA;product=tRNA-Asp
+PP541907.1	Genbank	gene	17220	17723	.	+	.	ID=gene-ND6;Name=ND6;gbkey=Gene;gene=ND6;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	17220	17723	.	+	0	ID=cds-XAT91339.1;Parent=gene-ND6;Dbxref=NCBI_GP:XAT91339.1;Name=XAT91339.1;gbkey=CDS;gene=ND6;product=NADH-ubiquinone oxidoreductase subunit 6;protein_id=XAT91339.1;transl_table=5
+PP541907.1	Genbank	tRNA	17818	17886	.	+	.	ID=rna-PP541907.1:17818..17886;gbkey=tRNA;product=tRNA-Pro
+PP541907.1	Genbank	exon	17818	17886	.	+	.	ID=exon-PP541907.1:17818..17886-1;Parent=rna-PP541907.1:17818..17886;gbkey=tRNA;product=tRNA-Pro
+PP541907.1	Genbank	tRNA	17970	18036	.	+	.	ID=rna-PP541907.1:17970..18036;gbkey=tRNA;product=tRNA-Met
+PP541907.1	Genbank	exon	17970	18036	.	+	.	ID=exon-PP541907.1:17970..18036-1;Parent=rna-PP541907.1:17970..18036;gbkey=tRNA;product=tRNA-Met
+PP541907.1	Genbank	tRNA	18120	18190	.	+	.	ID=rna-PP541907.1:18120..18190;gbkey=tRNA;product=tRNA-Thr
+PP541907.1	Genbank	exon	18120	18190	.	+	.	ID=exon-PP541907.1:18120..18190-1;Parent=rna-PP541907.1:18120..18190;gbkey=tRNA;product=tRNA-Thr
+PP541907.1	Genbank	gene	18192	18896	.	+	.	ID=gene-ATP6;Name=ATP6;gbkey=Gene;gene=ATP6;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	18192	18896	.	+	0	ID=cds-XAT91340.1;Parent=gene-ATP6;Dbxref=NCBI_GP:XAT91340.1;Name=XAT91340.1;gbkey=CDS;gene=ATP6;product=ATP synthase F0 subunit 6;protein_id=XAT91340.1;transl_table=5
+PP541907.1	Genbank	gene	19030	19391	.	+	.	ID=gene-ORFan;Name= ORFan;gbkey=Gene;gene= ORFan;gene_biotype=protein_coding
+PP541907.1	Genbank	gene	19732	20755	.	+	.	ID=gene-ND2;Name=ND2;gbkey=Gene;gene=ND2;gene_biotype=protein_coding
+PP541907.1	Genbank	CDS	19732	20755	.	+	0	ID=cds-XAT91341.1;Parent=gene-ND2;Dbxref=NCBI_GP:XAT91341.1;Name=XAT91341.1;Note=TAA stop codon is completed by the addition of 3' A residues to the mRNA;gbkey=CDS;gene=ND2;product=NADH-ubiquinone oxidoreductase subunit 2;protein_id=XAT91341.1;transl_except=(pos:20755..20755%2Caa:TERM);transl_table=5
+
