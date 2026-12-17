@@ -49,20 +49,10 @@ F and M denote mitotypes. Both occur in RNA from individuals of either sex. The 
 
 ## Scope and limitations
 
-The workflow starts from intermediate data. Several upstream steps are documented in the manuscript only or represented by saved results. These include original assemblies and annotations, initial read mapping, generation of the full specimen consensus alignments, tree inference, simulation of *cox2* controls and the original comparative codeml analyses underlying Tables S2–S4. Raw reads, BAM files and some original spreadsheets are external. The repository contains selected supplementary data. Some panels use raster artwork. Layout and labels can differ from the manuscript.
+The workflow starts from intermediate data. Several upstream steps are documented in the manuscript only or represented by saved results. These include original assemblies and annotations, initial read mapping, generation of the full specimen consensus alignments, tree inference, simulation of *cox2* controls and the original comparative codeml analyses underlying Tables S2–S4. Raw reads, BAM files are provided in SRA (PRJNA1577780)
 
-| Figure | Points to consider when reusing the files |
-|---|---|
-| 1, S2, S3 | The reconstruction uses 200-bp circular windows at 100-bp intervals and log₁₀(1 + depth). Earlier R scripts use a nominal 100-bp window and log₁₀(depth). |
-| 3 | The panel uses an archived alignment backbone. The manuscript describes MUSCLE for locating the syntenic region. The simulation design specified 1,000 replicates per null model. Each archived file contains 999 scores, all plotted. The reason for the difference is unknown. |
-| 4, S4 | The Python code divides female depth by 0.9006. The ratio of summed trimmed counts across the 32 listed mitochondrial features, including rRNAs, is 1,224,405 / 1,359,473 ≈ 0.90065. The historical script uses 0.9006773. These totals differ from whole-library read counts. Values below one are set to one before log transformation for display and regression. |
-| 6 | The reconstruction retains historical names. The revised figure uses *Ruditapes philippinarum*, *Macoma balthica*, *Arcuatula senhousia* and *Magallana gigas* for labels stored as *Venerupis philippinarum*, *Limnecola balthica*, *Musculista senhousia* and *Crassostrea gigas*, respectively. |
-| S7 | The reconstruction uses *cox1* divergence. The historical R scatterplot selects *cob* (*cytb*). The locus used in the submitted panel remains unconfirmed. |
-| S12 | Nine of 62 displayed specimen-level branch estimates come from fits with convergence warnings, including both *nad2* estimates for XZ7648. See the convergence_warning and include_plot columns of `build/S12_QC.csv`. Interpret flagged values cautiously. |
 
 ## Validation
-
-The default build checks output file integrity, the pairwise comparison table, six Figure 5 contrasts, S4 fits, ORFan call counts and S12 gene order. Agreement with archived outputs does not establish that the upstream analyses are correct or that all figures match the manuscript visually.
 
 Run `python optional/paml/run.py` without arguments to validate the 52 input sets. The default build and PAML input validation were tested locally. R scripts, BAM processing, codeml optimizations and the hosted GitHub Actions workflow were not run for this release. The [workflow](.github/workflows/figures.yml) is configured to run the Python build and upload its outputs as an artifact.
 
